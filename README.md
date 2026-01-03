@@ -152,10 +152,3 @@ projet/
 
 Projet réalisé dans le cadre du module "Mathématiques appliquées au traitement des données"
 
-## 📧 Support
-
-Pour toute question sur l'utilisation ou les calculs mathématiques, référez-vous au cahier des charges ou contactez l'encadrant.
-
----
-
-*Bon courage pour votre projet ! 🚀*
